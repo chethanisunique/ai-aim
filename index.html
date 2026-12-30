@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Headline: Valorant aim trainer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Headline</h1>
+  <nav id="tabs" aria-label="Sections">
+    <button data-tab="train">Train</button>
+    <button data-tab="sens">Find my sens</button>
+    <button data-tab="progress">Progress</button>
+    <button data-tab="setup">Setup</button>
+  </nav>
+  <form id="gear">
+    <label>DPI <input id="dpi" type="number" min="100" max="32000" step="50" required></label>
+    <label>Valorant sens <input id="sens" type="number" min="0.01" max="10" step="any" required></label>
+    <output id="gearOut"></output>
+  </form>
+</header>
+<p id="notice" role="status" hidden></p>
+<main id="main"></main>
+<div id="stage">
+  <canvas id="range"></canvas>
+  <div id="pause">
+    <h2>Paused</h2>
+    <button id="resume" class="primary">Resume</button>
+    <button id="quit">End run</button>
+  </div>
+</div>
+<script src="core.js"></script>
+<script src="game.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
